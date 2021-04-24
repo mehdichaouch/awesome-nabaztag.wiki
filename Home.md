@@ -23,3 +23,9 @@ Here you can found some How-to and tips...
 `systemd-analyze blame`
 
 `systemd-analyze critical-chain`
+
+## Improve boot
+
+You could start with `initial_turbo=30` in `/boot/config.txt`
+
+It runs the processor's at full speed for the first N seconds. It helps boot times - slightly.
