@@ -21,3 +21,5 @@ Here you can found some How-to and tips...
 `systemd-analyze`
 
 `systemd-analyze blame`
+
+`systemd-analyze critical-chain`
