@@ -11,3 +11,7 @@ Here you can found some How-to and tips...
 `cat ~/.ssh/id_rsa.pub | ssh pi@nabaztag.local 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'`
 
 `ssh-copy-id -i ~/.ssh/id_rsa pi@nabaztag.local`
+
+## [Debug](https://www.tagtagtag.fr/forum/showthread.php?tid=137&pid=1135#pid1135)
+
+`journalctl -f`
