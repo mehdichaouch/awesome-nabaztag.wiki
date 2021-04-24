@@ -15,3 +15,8 @@ Here you can found some How-to and tips...
 ## [Debug](https://www.tagtagtag.fr/forum/showthread.php?tid=137&pid=1135#pid1135)
 
 `journalctl -f`
+
+## Determine system boot-up performance statistics
+
+`systemd-analyze``
+`systemd-analyze blame `
